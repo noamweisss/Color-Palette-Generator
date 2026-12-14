@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>rclone (personal Google Drive client)</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 40rem; margin: 3rem auto; padding: 0 1rem; line-height: 1.6; color: #222; }
+  h1 { font-size: 1.6rem; }
+  h2 { font-size: 1.2rem; margin-top: 2rem; }
+</style>
+</head>
+<body>
+<h1>rclone (personal Google Drive client)</h1>
+<p>
+  This Google Cloud project, named "rclone", is a private OAuth client used with
+  <a href="https://rclone.org/">rclone</a>, an open-source command-line tool for
+  copying and verifying files.
+</p>
+<p>
+  It is used by one person only: its owner. It backs up and checks that owner's
+  own files in their own Google Drive. It is not offered to anyone else.
+</p>
+
+<h2 id="privacy">Privacy policy</h2>
+<ul>
+  <li>The app only accesses the Google Drive of the account that signs in to it,
+      which is the owner's account.</li>
+  <li>File data and metadata are transferred only between the owner's own
+      computer, the owner's own storage, and the owner's Google Drive.</li>
+  <li>No data is collected, stored, sold, or shared with any third party by
+      the app or its owner.</li>
+  <li>The sign-in token is stored only in the local rclone configuration file
+      on the owner's own computer. Access can be revoked at any time at
+      <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+  <li>The app's use of information received from Google APIs adheres to the
+      <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+      including the Limited Use requirements.</li>
+</ul>
+<p>Contact: via the owner's GitHub profile, <a href="https://github.com/noamweisss">github.com/noamweisss</a>.</p>
+<p><small>Last updated: 2026-12-14.</small></p>
+</body>
+</html>
